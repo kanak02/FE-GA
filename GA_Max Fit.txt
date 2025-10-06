@@ -1,0 +1,10 @@
+ maximum fitness      =    99.46462
+ maximum fitness      =   101.49860
+ maximum fitness      =    96.69498
+ maximum fitness      =    78.43037
+ maximum fitness      =    95.87730
+ maximum fitness      =    96.85340
+ maximum fitness      =    92.70123
+ maximum fitness      =    95.69392
+ maximum fitness      =    93.52424
+ maximum fitness      =    96.16705

@@ -1,0 +1,14 @@
+4
+16
+500
+100
+.85
+.1
+
+
+nparam
+lchrom
+ipopsize
+maxgen
+pcross
+pmutele_4

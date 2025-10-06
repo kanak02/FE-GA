@@ -1,0 +1,30 @@
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+
+ 55.000-20.000 -5.000 65.000
+ Fitness =  101.67230 found at generation =    0
+

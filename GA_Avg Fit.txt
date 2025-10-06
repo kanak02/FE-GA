@@ -1,0 +1,10 @@
+ average fitness      =    74.00427
+ average fitness      =    88.53458
+ average fitness      =    80.59587
+ average fitness      =    68.36586
+ average fitness      =    77.08114
+ average fitness      =    84.90588
+ average fitness      =    72.82310
+ average fitness      =    86.62639
+ average fitness      =    84.68362
+ average fitness      =    82.84398

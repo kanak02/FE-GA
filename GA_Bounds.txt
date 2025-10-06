@@ -1,0 +1,31 @@
+4
+-90
+90
+4
+-90
+90
+4
+-90
+90
+4
+-90
+90
+4
+-90
+90
+4
+-90
+90
+
+string length for variable_1	
+minimum and maximum bound on variable_1
+string length for variable_2	
+minimum and maximum bound on variable_2
+string length for variable_3	
+minimum and maximum bound on variable_3
+string length for variable_4	
+minimum and maximum bound on variable_4
+string length for variable_5	
+minimum and maximum bound on variable_5
+string length for variable_6	
+minimum and maximum bound on variable_6
